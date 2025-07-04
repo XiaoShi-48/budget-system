@@ -1,0 +1,3 @@
+Date: 10/10/1000  Amount: RM100.00  Category: FOOD
+Date: 10/10/1000  Amount: RM200.00  Category: GROCERIES
+Date: 10/10/1000  Amount: RM100.00  Category: FOOD
